@@ -1,0 +1,1 @@
+Go to releases and download the .love file. This is developed/tested on love 11.3, so make sure that is installed.
